@@ -1,0 +1,604 @@
+<<<<<<< HEAD
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>GDGoC ITS Workshop</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+
+<h1>GDGoC ITS Workshop 2026</h1>
+
+<p>
+Google Developer Groups on Campus
+Institut Teknologi Sepuluh Nopember
+</p>
+
+</header>
+
+
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+
+<!-- tombol navigasi -->
+<button onclick="showSection('home')">
+HOME
+</button>
+
+<button onclick="showSection('about')">
+ABOUT
+</button>
+
+<button onclick="showSection('program')">
+PROGRAM
+</button>
+
+<button onclick="showSection('register')">
+REGISTER
+</button>
+
+
+
+<!-- toggle dark mode -->
+<div class="toggle-container">
+
+<span>Dark Mode</span>
+
+<label class="switch">
+
+<input
+type="checkbox"
+onchange="toggleDarkMode()"
+>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+</nav>
+
+
+
+<!-- ================= KONTEN ================= -->
+<main class="container">
+
+
+
+<!-- HOME -->
+<section
+id="home"
+class="card"
+>
+
+<h2>Welcome</h2>
+
+<p>
+Selamat datang di website registrasi
+Workshop GDGoC ITS.
+
+Gunakan menu di atas untuk melihat
+informasi workshop dan melakukan
+pendaftaran.
+</p>
+
+</section>
+
+
+
+
+
+<!-- ABOUT -->
+<section
+id="about"
+class="card hidden"
+>
+
+<h2>About Event</h2>
+
+<p>
+
+GDGoC ITS Workshop adalah kegiatan
+belajar teknologi yang diadakan oleh
+Google Developer Groups on Campus ITS.
+
+Peserta akan mempelajari skill modern
+seperti Web Development, Machine Learning,
+dan Cloud Computing untuk mempersiapkan
+karir di bidang IT.
+
+</p>
+
+</section>
+
+
+
+
+
+<!-- PROGRAM -->
+<section
+id="program"
+class="card hidden"
+>
+
+<h2>Program Workshop</h2>
+
+
+<div class="flex">
+
+
+
+<div class="miniCard">
+
+<h3>Web Development</h3>
+
+<p>
+
+Belajar membuat website menggunakan
+HTML, CSS, dan JavaScript.
+
+</p>
+
+</div>
+
+
+
+<div class="miniCard">
+
+<h3>Machine Learning</h3>
+
+<p>
+
+Belajar dasar Artificial Intelligence
+dan pengolahan data.
+
+</p>
+
+</div>
+
+
+
+<div class="miniCard">
+
+<h3>Cloud Computing</h3>
+
+<p>
+
+Belajar deploy aplikasi ke cloud
+menggunakan teknologi modern.
+
+</p>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- REGISTER -->
+<section
+id="register"
+class="card hidden"
+>
+
+<h2>Register Workshop</h2>
+
+
+
+<form id="formRegister">
+
+<!-- input nama -->
+<label>
+Nama
+</label>
+
+<input
+type="text"
+id="nama"
+placeholder="Masukkan nama"
+>
+
+
+
+<!-- input email -->
+<label>
+Email
+</label>
+
+<input
+type="email"
+id="email"
+placeholder="Masukkan email"
+>
+
+
+
+<!-- pilihan workshop -->
+<label>
+Pilih Program
+</label>
+
+<select id="programDipilih">
+
+<option value="">
+Pilih Workshop
+</option>
+
+<option>
+Web Development
+</option>
+
+<option>
+Machine Learning
+</option>
+
+<option>
+Cloud Computing
+</option>
+
+</select>
+
+
+
+<!-- tombol submit -->
+<button type="submit">
+
+Submit
+
+</button>
+
+
+
+</form>
+
+
+
+<!-- hasil tampil setelah submit -->
+<p id="hasil">
+Belum ada data
+</p>
+
+
+
+</section>
+
+
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+
+<p>© 2026 GDGoC ITS</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+=======
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>GDGoC ITS Workshop</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+
+<h1>GDGoC ITS Workshop 2026</h1>
+
+<p>
+Google Developer Groups on Campus
+Institut Teknologi Sepuluh Nopember
+</p>
+
+</header>
+
+
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+
+<!-- tombol navigasi -->
+<button onclick="showSection('home')">
+HOME
+</button>
+
+<button onclick="showSection('about')">
+ABOUT
+</button>
+
+<button onclick="showSection('program')">
+PROGRAM
+</button>
+
+<button onclick="showSection('register')">
+REGISTER
+</button>
+
+
+
+<!-- toggle dark mode -->
+<div class="toggle-container">
+
+<span>Dark Mode</span>
+
+<label class="switch">
+
+<input
+type="checkbox"
+onchange="toggleDarkMode()"
+>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+</nav>
+
+
+
+<!-- ================= KONTEN ================= -->
+<main class="container">
+
+
+
+<!-- HOME -->
+<section
+id="home"
+class="card"
+>
+
+<h2>Welcome</h2>
+
+<p>
+Selamat datang di website registrasi
+Workshop GDGoC ITS.
+
+Gunakan menu di atas untuk melihat
+informasi workshop dan melakukan
+pendaftaran.
+</p>
+
+</section>
+
+
+
+
+
+<!-- ABOUT -->
+<section
+id="about"
+class="card hidden"
+>
+
+<h2>About Event</h2>
+
+<p>
+
+GDGoC ITS Workshop adalah kegiatan
+belajar teknologi yang diadakan oleh
+Google Developer Groups on Campus ITS.
+
+Peserta akan mempelajari skill modern
+seperti Web Development, Machine Learning,
+dan Cloud Computing untuk mempersiapkan
+karir di bidang IT.
+
+</p>
+
+</section>
+
+
+
+
+
+<!-- PROGRAM -->
+<section
+id="program"
+class="card hidden"
+>
+
+<h2>Program Workshop</h2>
+
+
+<div class="flex">
+
+
+
+<div class="miniCard">
+
+<h3>Web Development</h3>
+
+<p>
+
+Belajar membuat website menggunakan
+HTML, CSS, dan JavaScript.
+
+</p>
+
+</div>
+
+
+
+<div class="miniCard">
+
+<h3>Machine Learning</h3>
+
+<p>
+
+Belajar dasar Artificial Intelligence
+dan pengolahan data.
+
+</p>
+
+</div>
+
+
+
+<div class="miniCard">
+
+<h3>Cloud Computing</h3>
+
+<p>
+
+Belajar deploy aplikasi ke cloud
+menggunakan teknologi modern.
+
+</p>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- REGISTER -->
+<section
+id="register"
+class="card hidden"
+>
+
+<h2>Register Workshop</h2>
+
+
+
+<form id="formRegister">
+
+<!-- input nama -->
+<label>
+Nama
+</label>
+
+<input
+type="text"
+id="nama"
+placeholder="Masukkan nama"
+>
+
+
+
+<!-- input email -->
+<label>
+Email
+</label>
+
+<input
+type="email"
+id="email"
+placeholder="Masukkan email"
+>
+
+
+
+<!-- pilihan workshop -->
+<label>
+Pilih Program
+</label>
+
+<select id="programDipilih">
+
+<option value="">
+Pilih Workshop
+</option>
+
+<option>
+Web Development
+</option>
+
+<option>
+Machine Learning
+</option>
+
+<option>
+Cloud Computing
+</option>
+
+</select>
+
+
+
+<!-- tombol submit -->
+<button type="submit">
+
+Submit
+
+</button>
+
+
+
+</form>
+
+
+
+<!-- hasil tampil setelah submit -->
+<p id="hasil">
+Belum ada data
+</p>
+
+
+
+</section>
+
+
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+
+<p>© 2026 GDGoC ITS</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+>>>>>>> 94a81a210b4b0a237757f5271dd975eb4441308c
+</html>

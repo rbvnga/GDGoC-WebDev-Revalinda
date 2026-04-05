@@ -1,0 +1,632 @@
+<<<<<<< HEAD
+
+/* ================= BODY ================= */
+
+/* mengatur font dan background */
+body{
+
+font-family: Arial;
+
+margin:0;
+
+background:#f4f4f4;
+
+}
+
+
+
+/* ================= HEADER ================= */
+
+header{
+
+background:#4285F4;
+
+color:white;
+
+padding:20px;
+
+text-align:center;
+
+}
+
+
+
+/* ================= NAVBAR ================= */
+
+nav{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:10px;
+
+padding:10px;
+
+background:#e8f0fe;
+
+flex-wrap:wrap;
+
+}
+
+
+
+/* tombol menu */
+nav button{
+
+padding:10px;
+
+border:none;
+
+cursor:pointer;
+
+background:#34A853;
+
+color:white;
+
+}
+
+
+
+/* ================= FLEXBOX ================= */
+
+.container{
+
+display:flex;
+
+justify-content:center;
+
+padding:20px;
+
+}
+
+
+
+/* ================= CARD ================= */
+
+.card{
+
+width:650px;
+
+background:white;
+
+padding:20px;
+
+border-radius:10px;
+
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+
+}
+
+
+
+/* layout program */
+.flex{
+
+display:flex;
+
+gap:10px;
+
+}
+
+
+
+/* card kecil */
+.miniCard{
+
+flex:1;
+
+background:#f9f9f9;
+
+padding:10px;
+
+border-radius:8px;
+
+}
+
+
+
+/* input form */
+input, select{
+
+width:100%;
+
+padding:8px;
+
+margin-bottom:10px;
+
+}
+
+
+
+/* sembunyikan section */
+.hidden{
+
+display:none;
+
+}
+
+
+
+/* ================= FOOTER ================= */
+
+footer{
+
+text-align:center;
+
+padding:10px;
+
+background:#333;
+
+color:white;
+
+}
+
+
+
+/* ================= DARK MODE ================= */
+
+.dark{
+
+background:#121212;
+
+color:white;
+
+}
+
+
+
+/* card saat dark */
+.dark .card{
+
+background:#1e1e1e;
+
+color:white;
+
+}
+
+
+
+/* navbar saat dark */
+.dark nav{
+
+background:#1e1e1e;
+
+}
+
+
+
+/* program card saat dark */
+.dark .miniCard{
+
+background:#2a2a2a;
+
+color:white;
+
+}
+
+
+
+/* ================= TOGGLE SWITCH ================= */
+
+.toggle-container{
+
+display:flex;
+
+align-items:center;
+
+gap:8px;
+
+margin-left:20px;
+
+}
+
+
+
+/* switch */
+.switch{
+
+position:relative;
+
+display:inline-block;
+
+width:50px;
+
+height:24px;
+
+}
+
+
+
+/* sembunyikan checkbox */
+.switch input{
+
+display:none;
+
+}
+
+
+
+/* slider */
+.slider{
+
+position:absolute;
+
+cursor:pointer;
+
+top:0;
+
+left:0;
+
+right:0;
+
+bottom:0;
+
+background:#ccc;
+
+transition:0.3s;
+
+border-radius:20px;
+
+}
+
+
+
+/* bulatan */
+.slider:before{
+
+position:absolute;
+
+content:"";
+
+height:18px;
+
+width:18px;
+
+left:3px;
+
+bottom:3px;
+
+background:white;
+
+transition:0.3s;
+
+border-radius:50%;
+
+}
+
+
+
+/* saat aktif */
+input:checked + .slider{
+
+background:#34A853;
+
+}
+
+
+
+/* bulatan geser */
+input:checked + .slider:before{
+
+transform:translateX(26px);
+
+=======
+
+/* ================= BODY ================= */
+
+/* mengatur font dan background */
+body{
+
+font-family: Arial;
+
+margin:0;
+
+background:#f4f4f4;
+
+}
+
+
+
+/* ================= HEADER ================= */
+
+header{
+
+background:#4285F4;
+
+color:white;
+
+padding:20px;
+
+text-align:center;
+
+}
+
+
+
+/* ================= NAVBAR ================= */
+
+nav{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:10px;
+
+padding:10px;
+
+background:#e8f0fe;
+
+flex-wrap:wrap;
+
+}
+
+
+
+/* tombol menu */
+nav button{
+
+padding:10px;
+
+border:none;
+
+cursor:pointer;
+
+background:#34A853;
+
+color:white;
+
+}
+
+
+
+/* ================= FLEXBOX ================= */
+
+.container{
+
+display:flex;
+
+justify-content:center;
+
+padding:20px;
+
+}
+
+
+
+/* ================= CARD ================= */
+
+.card{
+
+width:650px;
+
+background:white;
+
+padding:20px;
+
+border-radius:10px;
+
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+
+}
+
+
+
+/* layout program */
+.flex{
+
+display:flex;
+
+gap:10px;
+
+}
+
+
+
+/* card kecil */
+.miniCard{
+
+flex:1;
+
+background:#f9f9f9;
+
+padding:10px;
+
+border-radius:8px;
+
+}
+
+
+
+/* input form */
+input, select{
+
+width:100%;
+
+padding:8px;
+
+margin-bottom:10px;
+
+}
+
+
+
+/* sembunyikan section */
+.hidden{
+
+display:none;
+
+}
+
+
+
+/* ================= FOOTER ================= */
+
+footer{
+
+text-align:center;
+
+padding:10px;
+
+background:#333;
+
+color:white;
+
+}
+
+
+
+/* ================= DARK MODE ================= */
+
+.dark{
+
+background:#121212;
+
+color:white;
+
+}
+
+
+
+/* card saat dark */
+.dark .card{
+
+background:#1e1e1e;
+
+color:white;
+
+}
+
+
+
+/* navbar saat dark */
+.dark nav{
+
+background:#1e1e1e;
+
+}
+
+
+
+/* program card saat dark */
+.dark .miniCard{
+
+background:#2a2a2a;
+
+color:white;
+
+}
+
+
+
+/* ================= TOGGLE SWITCH ================= */
+
+.toggle-container{
+
+display:flex;
+
+align-items:center;
+
+gap:8px;
+
+margin-left:20px;
+
+}
+
+
+
+/* switch */
+.switch{
+
+position:relative;
+
+display:inline-block;
+
+width:50px;
+
+height:24px;
+
+}
+
+
+
+/* sembunyikan checkbox */
+.switch input{
+
+display:none;
+
+}
+
+
+
+/* slider */
+.slider{
+
+position:absolute;
+
+cursor:pointer;
+
+top:0;
+
+left:0;
+
+right:0;
+
+bottom:0;
+
+background:#ccc;
+
+transition:0.3s;
+
+border-radius:20px;
+
+}
+
+
+
+/* bulatan */
+.slider:before{
+
+position:absolute;
+
+content:"";
+
+height:18px;
+
+width:18px;
+
+left:3px;
+
+bottom:3px;
+
+background:white;
+
+transition:0.3s;
+
+border-radius:50%;
+
+}
+
+
+
+/* saat aktif */
+input:checked + .slider{
+
+background:#34A853;
+
+}
+
+
+
+/* bulatan geser */
+input:checked + .slider:before{
+
+transform:translateX(26px);
+
+>>>>>>> 94a81a210b4b0a237757f5271dd975eb4441308c
+}
